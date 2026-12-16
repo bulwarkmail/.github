@@ -8,6 +8,8 @@ body:
       value: |
         Describe the feature you have in mind, and the problem it would solve. Concrete examples help more than general descriptions.
 
+        Bulwark's core takes what people expect from a mail, calendar, contacts and files client, and the settings an organisation makes for its users. Integrations with other services, apps of their own such as notes, and one team's workflow are plugins. [Core or plugin](https://bulwarkmail.org/docs/development/contributing#core-or-plugin) has the rule and how past requests were decided.
+
   - type: textarea
     id: problem
     attributes:
@@ -30,6 +32,18 @@ body:
     attributes:
       label: Alternatives Considered
       description: Have you considered any alternative solutions or workarounds?
+
+  - type: dropdown
+    id: fit
+    attributes:
+      label: Core or plugin
+      description: Where should this live? See the link above.
+      options:
+        - Core
+        - Plugin, but an API, slot or hook is missing
+        - Not sure
+    validations:
+      required: true
 
   - type: dropdown
     id: area

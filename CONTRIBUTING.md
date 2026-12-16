@@ -25,6 +25,7 @@ When filing a bug report, please include:
 
 ### Suggesting features
 
+- Read [Core or plugin](https://bulwarkmail.org/docs/development/contributing#core-or-plugin) first: integrations with other services and apps of their own are plugins, not core features
 - Open a [feature request issue](https://github.com/bulwarkmail/webmail/issues/new?template=feature_request.yml) with a detailed description
 - Explain the problem you're solving and why this feature would be valuable
 - Include mockups or examples if helpful
